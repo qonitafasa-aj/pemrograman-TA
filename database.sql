@@ -13,3 +13,11 @@ CREATE TABLE barang (
     lokasi VARCHAR(100),
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+INSERT INTO barang
+(kode_barang, nama_barang, kategori, stok, satuan, lokasi)
+VALUES
+('BRG001', 'Beras', 'Makanan', 100, 'Kg', 'Rak A1'),
+('BRG002', 'Minyak Goreng', 'Makanan', 75, 'Liter', 'Rak A2'),
+('BRG003', 'Gula', 'Makanan', 50, 'Kg', 'Rak A3'),
+('BRG004', 'Kardus', 'Perlengkapan', 200, 'Pcs', 'Rak B1'),
+('BRG005', 'Sabun', 'Kebersihan', 80, 'Pcs', 'Rak B2');
