@@ -21,3 +21,5 @@ VALUES
 ('BRG003', 'Gula', 'Makanan', 50, 'Kg', 'Rak A3'),
 ('BRG004', 'Kardus', 'Perlengkapan', 200, 'Pcs', 'Rak B1'),
 ('BRG005', 'Sabun', 'Kebersihan', 80, 'Pcs', 'Rak B2');
+SELECT name FROM sqlite_master
+WHERE type = 'table';

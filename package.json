@@ -1,15 +1,20 @@
-
 {
   "name": "smart_warehouse",
   "version": "1.0.0",
   "description": "Aplikasi pendataan isi gudang",
-  "main": "server.js",
-  "scripts": {
-    "start": "node server.js"
-  },
+ "main": "hono.js",
+"scripts": {
+  "dev": "wrangler dev",
+  "deploy": "wrangler deploy"
+},
+  
   "dependencies": {
     "dotenv": "^16.4.5",
     "express": "^4.21.2",
+    "hono": "^5.0.3",
     "mysql2": "^3.11.5"
+  },
+  "devDependencies": {
+    "wrangler": "^4.176.0"
   }
 }
